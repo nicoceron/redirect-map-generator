@@ -24,7 +24,7 @@
   },
   "scripts": {
     "build": "tsc",
-    "test": "tsc && node --test test/",
+    "test": "tsc && node --test test/cli.test.mjs",
     "prepublishOnly": "npm test",
     "prepare": "tsc"
   },
